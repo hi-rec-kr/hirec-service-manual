@@ -9,4 +9,4 @@
 
 | 매뉴얼 | 서비스 버전 | 받기 | 바뀐 내용 |
 |---|---|---|---|
-| ver 0.01 | 정식 ver 0.01 | [받기](https://github.com/hi-rec-kr/hirec-service-manual/raw/hacct-v0.01/hacct/HAcct-Manual.pdf) | 정식 서비스 첫 매뉴얼(114쪽) |
+| ver 0.01 | 정식 ver 0.01 | [받기](https://github.com/hi-rec-kr/hirec-service-manual/raw/23b048080c12f14618e9504e880a05f5ff987d8a/hacct/HAcct-Manual.pdf) | 정식 서비스 첫 매뉴얼(114쪽) |

@@ -5,7 +5,7 @@
 
 | 서비스 | 최신 매뉴얼 | 버전 기록 |
 |---|---|---|
-| HAcct (에이치어카운트) | [HAcct 사용설명서 받기](https://github.com/hi-rec-kr/hirec-service-manual/releases/download/hacct-latest/HAcct-Manual.pdf) | [hacct](hacct/README.md) |
+| HAcct (에이치어카운트) | [HAcct 사용설명서 받기](https://github.com/hi-rec-kr/hirec-service-manual/raw/main/hacct/HAcct-Manual.pdf) | [hacct](hacct/README.md) |
 
 - 서비스 주소: [HAcct](https://acct.hi-rec.com)
 - 매뉴얼은 서비스의 정식 버전이 바뀔 때 함께 새로 올라와요.
